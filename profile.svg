@@ -1,0 +1,42 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="100" fill="#F1F5F9"/>
+
+  <!-- Hair -->
+  <path d="M 50 80 Q 50 40 100 40 Q 150 40 150 80 Z" fill="#2C3E50"/>
+
+  <!-- Head -->
+  <circle cx="100" cy="110" r="50" fill="#F4A460"/>
+
+  <!-- Neck -->
+  <rect x="85" y="155" width="30" height="20" fill="#F4A460"/>
+
+  <!-- Body/Shirt -->
+  <rect x="50" y="175" width="100" height="60" rx="10" fill="#6366F1"/>
+
+  <!-- Eyes -->
+  <circle cx="85" cy="100" r="6" fill="#1E293B"/>
+  <circle cx="115" cy="100" r="6" fill="#1E293B"/>
+
+  <!-- Eye Shine -->
+  <circle cx="86" cy="98" r="2" fill="white"/>
+  <circle cx="116" cy="98" r="2" fill="white"/>
+
+  <!-- Eyebrows -->
+  <path d="M 78 88 Q 85 85 92 88" stroke="#2C3E50" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M 108 88 Q 115 85 122 88" stroke="#2C3E50" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Nose -->
+  <line x1="100" y1="100" x2="100" y2="115" stroke="#D2A679" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Mouth (Smile) -->
+  <path d="M 85 120 Q 100 130 115 120" stroke="#C07555" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Blush -->
+  <ellipse cx="70" cy="115" rx="8" ry="6" fill="#FFB6C1" opacity="0.6"/>
+  <ellipse cx="130" cy="115" rx="8" ry="6" fill="#FFB6C1" opacity="0.6"/>
+
+  <!-- Accent Design Elements -->
+  <circle cx="70" cy="60" r="4" fill="#6366F1" opacity="0.5"/>
+  <circle cx="130" cy="65" r="3" fill="#6366F1" opacity="0.5"/>
+</svg>

@@ -1,0 +1,130 @@
+/* Global Styles */
+* {
+    scroll-behavior: smooth;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes gradientShift {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+/* Hero Background */
+.hero-bg {
+    background: linear-gradient(135deg, #1F1535 0%, #0F0620 50%, #1a0e2e 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0F0620;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #EC4899 0%, #A78BFA 100%);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #DB2777 0%, #9370DB 100%);
+}
+
+/* Navbar Active Link */
+.nav-link.active {
+    background: linear-gradient(90deg, #EC4899 0%, #A78BFA 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+}
+
+/* Intersection Observer - Fade In Animation */
+.fade-in-section {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in-section.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Mobile Menu Hamburger Animation */
+#menuBtn span {
+    display: block;
+    transition: all 0.3s ease;
+}
+
+#menuBtn.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+}
+
+#menuBtn.active span:nth-child(2) {
+    opacity: 0;
+}
+
+#menuBtn.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* Glassmorphism Effect */
+.glassmorphism {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Utilities */
+.transition {
+    transition: all 0.3s ease;
+}
+
+/* Section Spacing */
+section {
+    scroll-margin-top: 80px;
+}
+
+/* Custom Font Sizes for Hero */
+h1 {
+    letter-spacing: -0.02em;
+}
